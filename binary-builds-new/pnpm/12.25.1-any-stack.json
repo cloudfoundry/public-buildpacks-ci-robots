@@ -1,0 +1,14 @@
+{
+  "version": "12.25.1",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/pnpm/pnpm_12.25.1_linux_x64_any-stack_390495e9.tgz",
+  "sha256": "390495e98adbed7ff00d8c2828d68ee39ad0b5bd95490e1e1be745e5fdbb7723",
+  "source": {
+    "url": "https://github.com/pnpm/pnpm/releases/download/v12.25.1/pnpm-linux-x64.tar.gz",
+    "md5": null,
+    "sha256": "390495e98adbed7ff00d8c2828d68ee39ad0b5bd95490e1e1be745e5fdbb7723",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "390495e98adbed7ff00d8c2828d68ee39ad0b5bd95490e1e1be745e5fdbb7723",
+  "sub_dependencies": {}
+}
