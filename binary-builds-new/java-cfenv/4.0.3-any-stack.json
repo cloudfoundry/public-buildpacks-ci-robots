@@ -1,0 +1,14 @@
+{
+  "version": "4.0.3",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/java-cfenv/java-cfenv_4.0.3_linux_noarch_any-stack_ebaaafd5.jar",
+  "sha256": "ebaaafd59171555105705e491c1e41bb49cfb666e8603a8038d3a7c3f3713a5c",
+  "source": {
+    "url": "https://repo1.maven.org/maven2/io/pivotal/cfenv/java-cfenv-all/4.0.3/java-cfenv-all-4.0.3.jar",
+    "md5": null,
+    "sha256": "",
+    "sha512": "",
+    "sha1": "84652de5b7ec4e60ff7967ffc2350ac06e0224e3"
+  },
+  "source_sha256": "ebaaafd59171555105705e491c1e41bb49cfb666e8603a8038d3a7c3f3713a5c",
+  "sub_dependencies": {}
+}
