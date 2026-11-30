@@ -1,0 +1,14 @@
+{
+  "version": "1.57.2",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/elastic-apm-agent/elastic-apm-agent_1.57.2_linux_noarch_any-stack_3ecdfc28.jar",
+  "sha256": "3ecdfc2879ae0938ea601f6e503d4caa7127f985920b558a967269c6b7e15213",
+  "source": {
+    "url": "https://repo1.maven.org/maven2/co/elastic/apm/elastic-apm-agent/1.57.2/elastic-apm-agent-1.57.2.jar",
+    "md5": null,
+    "sha256": "",
+    "sha512": "65e2ac8058f65e6acf6dd01a671736493ef5c4aca3095dd72829948c0f6e820ca956ae94c2940360bc19f30fd2e62e3bc32ba5907bb3f439a7bc7e46ae9c727c",
+    "sha1": null
+  },
+  "source_sha256": "3ecdfc2879ae0938ea601f6e503d4caa7127f985920b558a967269c6b7e15213",
+  "sub_dependencies": {}
+}
