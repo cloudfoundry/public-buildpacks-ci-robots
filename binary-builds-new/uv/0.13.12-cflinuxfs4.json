@@ -1,0 +1,14 @@
+{
+  "version": "0.13.12",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/uv/uv_0.13.12_linux_x64_cflinuxfs4_30e038a5.tgz",
+  "sha256": "30e038a5d2830d794c15250dbd5e92c24bf3a8490d8bc9cbcf1c910279355bb7",
+  "source": {
+    "url": "https://files.pythonhosted.org/packages/2e/57/50d3ab10ce89d9bee9b70068ab37c44cb0c2d2f9dd73218b1343c9f86cb8/uv-0.13.12.tar.gz",
+    "md5": "885eca62f534e935593dc8af798a74c0",
+    "sha256": "90312f3e4f7e2d8c7b2476ad8014029db15d533d5e093f6bc92ed4d8753c8c34",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "90312f3e4f7e2d8c7b2476ad8014029db15d533d5e093f6bc92ed4d8753c8c34",
+  "sub_dependencies": {}
+}
