@@ -1,0 +1,14 @@
+{
+  "version": "2026.4.2",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/jrebel/jrebel_2026.4.2_linux_noarch_any-stack_445c2a0b.zip",
+  "sha256": "445c2a0b2d6658dcc064f9ed2f06f3fbc9749b176cb45a6c33bbddf39ba64f0e",
+  "source": {
+    "url": "https://dl.zeroturnaround.com/jrebel/releases/jrebel-2026.4.2-nosetup.zip",
+    "md5": null,
+    "sha256": "445c2a0b2d6658dcc064f9ed2f06f3fbc9749b176cb45a6c33bbddf39ba64f0e",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "445c2a0b2d6658dcc064f9ed2f06f3fbc9749b176cb45a6c33bbddf39ba64f0e",
+  "sub_dependencies": {}
+}
