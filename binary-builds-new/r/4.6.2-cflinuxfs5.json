@@ -1,7 +1,7 @@
 {
   "version": "4.6.2",
-  "url": "https://buildpacks.cloudfoundry.org/dependencies/r/r_4.6.2_linux_noarch_cflinuxfs5_44f708cb.tgz",
-  "sha256": "44f708cb3882aaad00d802e5b9eea4597ddad60992fcc582f1bae2f0c1356bb3",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/r/r_4.6.2_linux_noarch_cflinuxfs5_105e85b8.tgz",
+  "sha256": "105e85b87606d31bac5e70f1f67664b98557ec6fd2b0291fe80e69a6f1fbd7d1",
   "source": {
     "url": "https://cran.r-project.org/src/base/R-4/R-4.6.2.tar.gz",
     "md5": null,
@@ -31,9 +31,9 @@
     },
     "shiny": {
       "source": {
-        "url": "https://cran.r-project.org/src/contrib/shiny_1.14.0.tar.gz"
+        "url": "https://cran.r-project.org/src/contrib/shiny_1.15.0.tar.gz"
       },
-      "version": "1.14.0"
+      "version": "1.15.0"
     }
   },
   "git_commit_sha": "c297040f6392b1dac6e5c0eb398422cfdaedf540ae2205edb9ad0d10cb10ee00"
