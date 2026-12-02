@@ -1,16 +1,42 @@
-newpackages_cflinuxfs4_1795790709:
+newpackages_cflinuxfs4_1796222608:
 
 ```
--ii  binutils                  2.38-4ubuntu2.12 amd64 GNU assembler, linker and binary utilities
--ii  binutils-common:amd64     2.38-4ubuntu2.12 amd64 Common files for the GNU assembler, linker and binary utilities
--ii  binutils-x86-64-linux-gnu 2.38-4ubuntu2.12 amd64 GNU binary utilities, for x86-64-linux-gnu target
-+ii  binutils                  2.38-4ubuntu2.14 amd64 GNU assembler, linker and binary utilities
-+ii  binutils-common:amd64     2.38-4ubuntu2.14 amd64 Common files for the GNU assembler, linker and binary utilities
-+ii  binutils-x86-64-linux-gnu 2.38-4ubuntu2.14 amd64 GNU binary utilities, for x86-64-linux-gnu target
--ii  libbinutils:amd64         2.38-4ubuntu2.12 amd64 GNU binary utilities (private shared library)
-+ii  libbinutils:amd64         2.38-4ubuntu2.14 amd64 GNU binary utilities (private shared library)
--ii  libctf-nobfd0:amd64       2.38-4ubuntu2.12 amd64 Compact C Type Format library (runtime, no BFD dependency)
--ii  libctf0:amd64             2.38-4ubuntu2.12 amd64 Compact C Type Format library (runtime, BFD dependency)
-+ii  libctf-nobfd0:amd64       2.38-4ubuntu2.14 amd64 Compact C Type Format library (runtime, no BFD dependency)
-+ii  libctf0:amd64             2.38-4ubuntu2.14 amd64 Compact C Type Format library (runtime, BFD dependency)
+-ii  ca-certificates                   20260816ubuntu0.22.04.2  all   Common CA certificates
++ii  ca-certificates                   20261130ubuntu0.22.04.1  all   Common CA certificates
+-ii  git                               1:2.34.1-1ubuntu1.18     amd64 fast, scalable, distributed revision control system
+-ii  git-man                           1:2.34.1-1ubuntu1.18     all   fast, scalable, distributed revision control system (manual pages)
++ii  git                               1:2.34.1-1ubuntu1.20     amd64 fast, scalable, distributed revision control system
++ii  git-man                           1:2.34.1-1ubuntu1.20     all   fast, scalable, distributed revision control system (manual pages)
+-ii  icu-devtools                      70.1-2                   amd64 Development utilities for International Components for Unicode
++ii  icu-devtools                      70.1-2ubuntu1.1          amd64 Development utilities for International Components for Unicode
+-ii  jq                                1.6-2.1ubuntu3.2         amd64 lightweight and flexible command-line JSON processor
++ii  jq                                1.6-2.1ubuntu3.3         amd64 lightweight and flexible command-line JSON processor
+-ii  libevent-2.1-7:amd64              2.1.12-stable-1ubuntu0.2 amd64 Asynchronous event notification library
++ii  libevent-2.1-7:amd64              2.1.12-stable-1ubuntu0.3 amd64 Asynchronous event notification library
+-ii  libexpat1:amd64                   2.4.7-1ubuntu0.10        amd64 XML parsing C library - runtime library
+-ii  libexpat1-dev:amd64               2.4.7-1ubuntu0.10        amd64 XML parsing C library - development kit
++ii  libexpat1:amd64                   2.4.7-1ubuntu0.11        amd64 XML parsing C library - runtime library
++ii  libexpat1-dev:amd64               2.4.7-1ubuntu0.11        amd64 XML parsing C library - development kit
+-ii  libicu-dev:amd64                  70.1-2                   amd64 Development files for International Components for Unicode
+-ii  libicu70:amd64                    70.1-2                   amd64 International Components for Unicode
++ii  libicu-dev:amd64                  70.1-2ubuntu1.1          amd64 Development files for International Components for Unicode
++ii  libicu70:amd64                    70.1-2ubuntu1.1          amd64 International Components for Unicode
+-ii  libjq1:amd64                      1.6-2.1ubuntu3.2         amd64 lightweight and flexible command-line JSON processor - shared library
++ii  libjq1:amd64                      1.6-2.1ubuntu3.3         amd64 lightweight and flexible command-line JSON processor - shared library
+-ii  libsasl2-2:amd64                  2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - authentication abstraction library
+-ii  libsasl2-dev                      2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - development files for authentication abstraction library
+-ii  libsasl2-modules:amd64            2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - pluggable authentication modules
+-ii  libsasl2-modules-db:amd64         2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - pluggable authentication modules (DB)
+-ii  libsasl2-modules-gssapi-mit:amd64 2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - pluggable authentication modules (GSSAPI)
++ii  libsasl2-2:amd64                  2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - authentication abstraction library
++ii  libsasl2-dev                      2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - development files for authentication abstraction library
++ii  libsasl2-modules:amd64            2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - pluggable authentication modules
++ii  libsasl2-modules-db:amd64         2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - pluggable authentication modules (DB)
++ii  libsasl2-modules-gssapi-mit:amd64 2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - pluggable authentication modules (GSSAPI)
+-ii  libslang2:amd64                   2.3.2-5build4            amd64 S-Lang programming library - runtime version
++ii  libslang2:amd64                   2.3.2-5ubuntu0.1         amd64 S-Lang programming library - runtime version
+-ii  rsync                             3.2.7-0ubuntu0.22.04.7   amd64 fast, versatile, remote (and local) file-copying tool
++ii  rsync                             3.2.8-0ubuntu0.22.04.1   amd64 fast, versatile, remote (and local) file-copying tool
+-ii  zip                               3.0-12build2             amd64 Archiver for .zip files
++ii  zip                               3.0-12ubuntu0.1          amd64 Archiver for .zip files
 ```
