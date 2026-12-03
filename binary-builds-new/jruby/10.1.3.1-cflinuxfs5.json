@@ -1,0 +1,14 @@
+{
+  "version": "10.1.3.1",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/jruby/jruby_10.1.3.1-ruby-4.0_linux_x64_cflinuxfs5_18d35822.tgz",
+  "sha256": "18d35822f0add449b955411cd3bd20e460db48414e1ed05114c1f0b1c48eab02",
+  "source": {
+    "url": "https://github.com/jruby/jruby/releases/download/10.1.3.1/jruby-src-10.1.3.1.zip",
+    "md5": null,
+    "sha256": "9ff3566481d109d841eef07a1b82bb61d878285bb0c9ca20db6c3c5a49f374e4",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "9ff3566481d109d841eef07a1b82bb61d878285bb0c9ca20db6c3c5a49f374e4",
+  "sub_dependencies": {}
+}
