@@ -1,4 +1,4 @@
-newpackages_cflinuxfs4_1796222608:
+newpackages_cflinuxfs4_1796309092:
 
 ```
 -ii  ca-certificates                   20260816ubuntu0.22.04.2  all   Common CA certificates
@@ -23,18 +23,32 @@ newpackages_cflinuxfs4_1796222608:
 +ii  libicu70:amd64                    70.1-2ubuntu1.1          amd64 International Components for Unicode
 -ii  libjq1:amd64                      1.6-2.1ubuntu3.2         amd64 lightweight and flexible command-line JSON processor - shared library
 +ii  libjq1:amd64                      1.6-2.1ubuntu3.3         amd64 lightweight and flexible command-line JSON processor - shared library
+-ii  libnghttp2-14:amd64               1.43.0-1ubuntu0.4        amd64 library implementing HTTP/2 protocol (shared library)
++ii  libnghttp2-14:amd64               1.43.0-1ubuntu0.5        amd64 library implementing HTTP/2 protocol (shared library)
 -ii  libsasl2-2:amd64                  2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - authentication abstraction library
 -ii  libsasl2-dev                      2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - development files for authentication abstraction library
 -ii  libsasl2-modules:amd64            2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - pluggable authentication modules
 -ii  libsasl2-modules-db:amd64         2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - pluggable authentication modules (DB)
 -ii  libsasl2-modules-gssapi-mit:amd64 2.1.27+dfsg2-3ubuntu1.2  amd64 Cyrus SASL - pluggable authentication modules (GSSAPI)
-+ii  libsasl2-2:amd64                  2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - authentication abstraction library
-+ii  libsasl2-dev                      2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - development files for authentication abstraction library
-+ii  libsasl2-modules:amd64            2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - pluggable authentication modules
-+ii  libsasl2-modules-db:amd64         2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - pluggable authentication modules (DB)
-+ii  libsasl2-modules-gssapi-mit:amd64 2.1.27+dfsg2-3ubuntu1.3  amd64 Cyrus SASL - pluggable authentication modules (GSSAPI)
++ii  libsasl2-2:amd64                  2.1.27+dfsg2-3ubuntu1.4  amd64 Cyrus SASL - authentication abstraction library
++ii  libsasl2-dev                      2.1.27+dfsg2-3ubuntu1.4  amd64 Cyrus SASL - development files for authentication abstraction library
++ii  libsasl2-modules:amd64            2.1.27+dfsg2-3ubuntu1.4  amd64 Cyrus SASL - pluggable authentication modules
++ii  libsasl2-modules-db:amd64         2.1.27+dfsg2-3ubuntu1.4  amd64 Cyrus SASL - pluggable authentication modules (DB)
++ii  libsasl2-modules-gssapi-mit:amd64 2.1.27+dfsg2-3ubuntu1.4  amd64 Cyrus SASL - pluggable authentication modules (GSSAPI)
 -ii  libslang2:amd64                   2.3.2-5build4            amd64 S-Lang programming library - runtime version
 +ii  libslang2:amd64                   2.3.2-5ubuntu0.1         amd64 S-Lang programming library - runtime version
+-ii  libssl-dev:amd64                  3.0.2-0ubuntu1.30        amd64 Secure Sockets Layer toolkit - development files
+-ii  libssl3:amd64                     3.0.2-0ubuntu1.30        amd64 Secure Sockets Layer toolkit - shared libraries
++ii  libssl-dev:amd64                  3.0.2-0ubuntu1.31        amd64 Secure Sockets Layer toolkit - development files
++ii  libssl3:amd64                     3.0.2-0ubuntu1.31        amd64 Secure Sockets Layer toolkit - shared libraries
+-ii  libtiff-dev:amd64                 4.3.0-6ubuntu0.14        amd64 Tag Image File Format library (TIFF), development files
+-ii  libtiff5:amd64                    4.3.0-6ubuntu0.14        amd64 Tag Image File Format (TIFF) library
+-ii  libtiffxx5:amd64                  4.3.0-6ubuntu0.14        amd64 Tag Image File Format (TIFF) library -- C++ interface
++ii  libtiff-dev:amd64                 4.3.0-6ubuntu0.15        amd64 Tag Image File Format library (TIFF), development files
++ii  libtiff5:amd64                    4.3.0-6ubuntu0.15        amd64 Tag Image File Format (TIFF) library
++ii  libtiffxx5:amd64                  4.3.0-6ubuntu0.15        amd64 Tag Image File Format (TIFF) library -- C++ interface
+-ii  openssl                           3.0.2-0ubuntu1.30        amd64 Secure Sockets Layer toolkit - cryptographic utility
++ii  openssl                           3.0.2-0ubuntu1.31        amd64 Secure Sockets Layer toolkit - cryptographic utility
 -ii  rsync                             3.2.7-0ubuntu0.22.04.7   amd64 fast, versatile, remote (and local) file-copying tool
 +ii  rsync                             3.2.8-0ubuntu0.22.04.1   amd64 fast, versatile, remote (and local) file-copying tool
 -ii  zip                               3.0-12build2             amd64 Archiver for .zip files
