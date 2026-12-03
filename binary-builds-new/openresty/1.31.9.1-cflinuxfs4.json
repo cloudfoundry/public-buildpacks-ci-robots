@@ -1,0 +1,14 @@
+{
+  "version": "1.31.9.1",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/openresty/openresty_1.31.9.1_linux_x64_cflinuxfs4_e4e595d8.tgz",
+  "sha256": "e4e595d867e91e51130dbccb76599adc3bededd5c257603dc2df278a314eaf93",
+  "source": {
+    "url": "http://openresty.org/download/openresty-1.31.9.1.tar.gz",
+    "md5": null,
+    "sha256": "71d49935bdc186dafc1f4b0a8ba44dba1bf4abc8ca52d4621f2039ec8fdcc95f",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "71d49935bdc186dafc1f4b0a8ba44dba1bf4abc8ca52d4621f2039ec8fdcc95f",
+  "sub_dependencies": {}
+}
