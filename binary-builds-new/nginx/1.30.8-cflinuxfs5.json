@@ -1,0 +1,14 @@
+{
+  "version": "1.30.8",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/nginx/nginx_1.30.8_linux_x64_cflinuxfs5_1c4f8fd1.tgz",
+  "sha256": "1c4f8fd1988ed23d4d264284f5de7fa94b1e9a2832ae5c16ed740775c572e3b2",
+  "source": {
+    "url": "http://nginx.org/download/nginx-1.30.8.tar.gz",
+    "md5": null,
+    "sha256": "f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "f867314ada32e717b949930859656c48a72dc6657aec598db58af2f98a40e1c1",
+  "sub_dependencies": {}
+}
