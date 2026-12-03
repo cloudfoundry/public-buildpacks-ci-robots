@@ -1,0 +1,14 @@
+{
+  "version": "9.4.16.1",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/jruby/jruby_9.4.16.1-ruby-3.1_linux_x64_cflinuxfs4_cb372878.tgz",
+  "sha256": "cb372878773f6b8c7440ad47958c76c1e2365223b96f3f0339991689ad8b87f3",
+  "source": {
+    "url": "https://github.com/jruby/jruby/releases/download/9.4.16.1/jruby-src-9.4.16.1.zip",
+    "md5": null,
+    "sha256": "02f39590ca130a4bf67f750ea09d603b1aa45ef52c4b55b761d9a71d63a23761",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "02f39590ca130a4bf67f750ea09d603b1aa45ef52c4b55b761d9a71d63a23761",
+  "sub_dependencies": {}
+}
