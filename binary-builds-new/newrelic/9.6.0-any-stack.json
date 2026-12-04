@@ -1,0 +1,14 @@
+{
+  "version": "9.6.0",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/newrelic/newrelic_9.6.0_linux_noarch_any-stack_979c3f10.zip",
+  "sha256": "979c3f10ebe6770635c10358802d3c175a8168c64e98182d8c170608865e2d54",
+  "source": {
+    "url": "https://download.newrelic.com/newrelic/java-agent/newrelic-agent/9.6.0/newrelic-java-9.6.0.zip",
+    "md5": null,
+    "sha256": "979c3f10ebe6770635c10358802d3c175a8168c64e98182d8c170608865e2d54",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "979c3f10ebe6770635c10358802d3c175a8168c64e98182d8c170608865e2d54",
+  "sub_dependencies": {}
+}
