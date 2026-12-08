@@ -1,0 +1,14 @@
+{
+  "version": "11.0.101",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/dotnet-sdk/dotnet-sdk_11.0.101_linux_x64_cflinuxfs4_6e2c043f.tar.xz",
+  "sha256": "6e2c043f76373964ed9d1d3072ae0960d6e31b56fc15abf93298d6bd166a3905",
+  "source": {
+    "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/11.0.101/dotnet-sdk-11.0.101-linux-x64.tar.gz",
+    "md5": null,
+    "sha256": "1cd08a89c9ec94222d3f2fdcc20afa744e1350c3d1f05f491eb294b3a6ccaef4",
+    "sha512": "295c0ef8402bc44557afca3ec502aae5cff0fd3b0311e3aa617b15b04d5346bec039012c109fc27f116ab4db2b96f3af0846d72b38dfc5fd7d1aa2c0fc2d6c06",
+    "sha1": null
+  },
+  "source_sha256": "1cd08a89c9ec94222d3f2fdcc20afa744e1350c3d1f05f491eb294b3a6ccaef4",
+  "sub_dependencies": {}
+}
