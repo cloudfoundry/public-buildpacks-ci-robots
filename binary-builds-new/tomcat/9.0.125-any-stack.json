@@ -1,0 +1,14 @@
+{
+  "version": "9.0.125",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/tomcat/tomcat_9.0.125_linux_noarch_any-stack_cdde875a.tgz",
+  "sha256": "cdde875a3114caf1138dd24c83cc97e7c4a45d23e6954d71b538fb4607f211e0",
+  "source": {
+    "url": "https://archive.apache.org/dist/tomcat/tomcat-9/v9.0.125/bin/apache-tomcat-9.0.125.tar.gz",
+    "md5": null,
+    "sha256": "",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "cdde875a3114caf1138dd24c83cc97e7c4a45d23e6954d71b538fb4607f211e0",
+  "sub_dependencies": {}
+}
