@@ -1,0 +1,14 @@
+{
+  "version": "11.0.1",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/dotnet-aspnetcore/dotnet-aspnetcore_11.0.1_linux_x64_cflinuxfs4_9b4ee8ea.tar.xz",
+  "sha256": "9b4ee8eadc37385b7ba5c7c18760dcfffec667ff85921c1bb4c97c1c682af9ba",
+  "source": {
+    "url": "https://builds.dotnet.microsoft.com/dotnet/aspnetcore/Runtime/11.0.1/aspnetcore-runtime-11.0.1-linux-x64.tar.gz",
+    "md5": null,
+    "sha256": "41d0642dc50ef273b7c021ce7c21cc9e708df44c65bba305efcd6223d94b2e0e",
+    "sha512": "dd0209247d4d0502e72a41a4bee8466eb78e0c2684d9fe247c1cb6403d9f6f01fb289169a66d7cb4ac26f0aca0b88b987204278b5bada62066439d5534b851e9",
+    "sha1": null
+  },
+  "source_sha256": "41d0642dc50ef273b7c021ce7c21cc9e708df44c65bba305efcd6223d94b2e0e",
+  "sub_dependencies": {}
+}
