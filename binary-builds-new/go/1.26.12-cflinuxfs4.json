@@ -1,0 +1,14 @@
+{
+  "version": "1.26.12",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/go/go_1.26.12_linux_x64_cflinuxfs4_b48d4815.tgz",
+  "sha256": "b48d4815eb9f8c5f68817c2098190fd52124325dbc92719908e26f89c220aac2",
+  "source": {
+    "url": "https://dl.google.com/go/go1.26.12.src.tar.gz",
+    "md5": null,
+    "sha256": "7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01",
+  "sub_dependencies": {}
+}
