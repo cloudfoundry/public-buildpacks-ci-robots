@@ -1,0 +1,14 @@
+{
+  "version": "3.14.11",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/python/python_3.14.11_linux_x64_cflinuxfs5_eadde05c.tgz",
+  "sha256": "eadde05c1847ec5fa24d05a2ae89259379e8ef38a14695b3112004d1272cef10",
+  "source": {
+    "url": "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tgz",
+    "md5": null,
+    "sha256": "f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "f5ef0f2eee3292c1f4bc08318f5325fa1fbb050d1f1182ec44f261492281a1c4",
+  "sub_dependencies": {}
+}
