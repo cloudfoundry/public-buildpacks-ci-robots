@@ -1,0 +1,14 @@
+{
+  "version": "11.0.1",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/dotnet-runtime/dotnet-runtime_11.0.1_linux_x64_cflinuxfs4_82ecad29.tar.xz",
+  "sha256": "82ecad298a4d058b712b05b0ca31f54ae5186f7c6077007d82dab95ec86f4261",
+  "source": {
+    "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/11.0.1/dotnet-runtime-11.0.1-linux-x64.tar.gz",
+    "md5": null,
+    "sha256": "540a901e2f87f7c8728ff63215b001dffb556a6a437702a219c9c23a484e8f70",
+    "sha512": "9fab9a585caf3b67338603403e9ba766fa886da51b1bf6ddb73fab1a4d435defbee99f760405fc93f6c8f824a91c9e0f2d51d8c965db032eb3779e7923c5ae7d",
+    "sha1": null
+  },
+  "source_sha256": "540a901e2f87f7c8728ff63215b001dffb556a6a437702a219c9c23a484e8f70",
+  "sub_dependencies": {}
+}
