@@ -1,0 +1,14 @@
+{
+  "version": "6.40.0",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/contrast-security/contrast-security_6.40.0_linux_noarch_any-stack_8ba796ce.jar",
+  "sha256": "8ba796ce75f15dd7d4f0eab68c404224440aac2633d9acb2dbb9952dd44645bd",
+  "source": {
+    "url": "https://repo1.maven.org/maven2/com/contrastsecurity/contrast-agent/6.40.0/contrast-agent-6.40.0.jar",
+    "md5": null,
+    "sha256": "",
+    "sha512": "",
+    "sha1": "9634dd56886ce2ab1f2cf9f1392695bfeb917961"
+  },
+  "source_sha256": "8ba796ce75f15dd7d4f0eab68c404224440aac2633d9acb2dbb9952dd44645bd",
+  "sub_dependencies": {}
+}
