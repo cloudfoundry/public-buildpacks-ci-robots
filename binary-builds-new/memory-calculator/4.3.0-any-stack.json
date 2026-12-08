@@ -1,0 +1,14 @@
+{
+  "version": "4.3.0",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/memory-calculator/memory-calculator_4.3.0_linux_x64_any-stack_c220b7e2.tgz",
+  "sha256": "c220b7e2fd1abafd90822b100bd180111670e4f8707a92ecf35520c0be547f74",
+  "source": {
+    "url": "https://github.com/cloudfoundry/java-buildpack-memory-calculator/releases/download/v4.3.0/memory-calculator-4.3.0-linux-amd64.tgz",
+    "md5": null,
+    "sha256": "c220b7e2fd1abafd90822b100bd180111670e4f8707a92ecf35520c0be547f74",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "c220b7e2fd1abafd90822b100bd180111670e4f8707a92ecf35520c0be547f74",
+  "sub_dependencies": {}
+}
