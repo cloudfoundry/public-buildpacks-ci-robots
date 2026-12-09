@@ -1,0 +1,14 @@
+{
+  "version": "26.15.0",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/node/node_26.15.0_linux_x64_cflinuxfs5_37c853be.tgz",
+  "sha256": "37c853be49abadeba6499b896138a6c82597f24737c387875973a1271aef9bd7",
+  "source": {
+    "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0.tar.gz",
+    "md5": null,
+    "sha256": "8f9969be7f77b5814ac1981cd1f1c1b5bb1dce45f48f9d7632670f41611c648c",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "8f9969be7f77b5814ac1981cd1f1c1b5bb1dce45f48f9d7632670f41611c648c",
+  "sub_dependencies": {}
+}
