@@ -1,0 +1,14 @@
+{
+  "version": "4.1.2",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/rubygems/rubygems_4.1.2_linux_noarch_any-stack_a14090f8.tgz",
+  "sha256": "a14090f804acce8faa5186a1882d6a9dda2de12981c4df57ee8c92936f2f73a1",
+  "source": {
+    "url": "https://rubygems.org/rubygems/rubygems-4.1.2.tgz",
+    "md5": null,
+    "sha256": "baca21ce50a9685e66588b76ef9d09597448ddfeba8b65964f4f1c6df73e75d7",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "baca21ce50a9685e66588b76ef9d09597448ddfeba8b65964f4f1c6df73e75d7",
+  "sub_dependencies": {}
+}
