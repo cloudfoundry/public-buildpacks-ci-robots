@@ -1,0 +1,14 @@
+{
+  "version": "10.1.63",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/tomcat/tomcat_10.1.63_linux_noarch_any-stack_3672298a.tgz",
+  "sha256": "3672298a13a4ae32ea0608cf90a570e1ee1b7301395af088178dc5c91383d72a",
+  "source": {
+    "url": "https://archive.apache.org/dist/tomcat/tomcat-10/v10.1.63/bin/apache-tomcat-10.1.63.tar.gz",
+    "md5": null,
+    "sha256": "",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "3672298a13a4ae32ea0608cf90a570e1ee1b7301395af088178dc5c91383d72a",
+  "sub_dependencies": {}
+}
