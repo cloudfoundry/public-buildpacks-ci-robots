@@ -1,0 +1,14 @@
+{
+  "version": "146.0.0",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/hwc/hwc_146.0.0_windows_x86-64_any-stack_11b743ca.zip",
+  "sha256": "11b743caef822f26cb58f716243977a8c5f86fd1493a2c131e3eb461e925fa76",
+  "source": {
+    "url": "https://github.com/cloudfoundry/hwc/archive/146.0.0.tar.gz",
+    "md5": null,
+    "sha256": "eb9981ac6b93ab5567f30577d140638a2e6d9d46ce807873d3de1fb183957e50",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "eb9981ac6b93ab5567f30577d140638a2e6d9d46ce807873d3de1fb183957e50",
+  "sub_dependencies": {}
+}
