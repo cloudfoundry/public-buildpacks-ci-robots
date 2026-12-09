@@ -1,0 +1,14 @@
+{
+  "version": "2.11.4",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/composer/composer_2.11.4_linux_noarch_any-stack_564e8ef1.phar",
+  "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+  "source": {
+    "url": "https://github.com/composer/composer/releases/download/2.11.4/composer.phar",
+    "md5": null,
+    "sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "564e8ef1c09f08d3e3244b652e61379ee5153a8ea014debce0490ac9f81ec8de",
+  "sub_dependencies": {}
+}
