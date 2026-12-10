@@ -1,0 +1,14 @@
+{
+  "version": "26.3.1",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/pip/pip_26.3.1_linux_noarch_cflinuxfs4_d1838ae9.tgz",
+  "sha256": "d1838ae9a5bbeaaeeb214c83955291aa8b6d8ec71f39205793c8c1d560bdfd2e",
+  "source": {
+    "url": "https://files.pythonhosted.org/packages/a0/8b/08f444d34df3d628402a0ab6ba23de930808fe69f56f4a6cd25aecbf7609/pip-26.3.1.tar.gz",
+    "md5": "b63d23feb688c80021c8d1f800823d6a",
+    "sha256": "ee241985dd691cdaad474d27452e5014a546fb24b174c8b6419f8b77792c6a79",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "ee241985dd691cdaad474d27452e5014a546fb24b174c8b6419f8b77792c6a79",
+  "sub_dependencies": {}
+}
