@@ -1,7 +1,7 @@
 {
   "version": "4.5.3",
-  "url": "https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs4_9812843b.tgz",
-  "sha256": "9812843be37f533081a8e36b52d84d658dcfa8193f984ed465dfebddbae28eb2",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/r/r_4.5.3_linux_noarch_cflinuxfs4_0676e0bf.tgz",
+  "sha256": "0676e0bf6c27b14ba78f3da66ef849d331237f6abe376e85c4c17bbd5404848a",
   "source": {
     "url": "https://cran.r-project.org/src/base/R-4/R-4.5.3.tar.gz",
     "md5": null,
@@ -19,9 +19,9 @@
     },
     "forecast": {
       "source": {
-        "url": "https://cran.r-project.org/src/contrib/forecast_9.0.2.tar.gz"
+        "url": "https://cran.r-project.org/src/contrib/forecast_9.1.0.tar.gz"
       },
-      "version": "9.0.2"
+      "version": "9.1.0"
     },
     "plumber": {
       "source": {
