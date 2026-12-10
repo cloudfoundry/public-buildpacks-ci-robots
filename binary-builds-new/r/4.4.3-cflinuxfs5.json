@@ -1,7 +1,7 @@
 {
   "version": "4.4.3",
-  "url": "https://buildpacks.cloudfoundry.org/dependencies/r/r_4.4.3_linux_noarch_cflinuxfs5_0695c6ef.tgz",
-  "sha256": "0695c6efe8c35c56ef5ae074a423a0b64f3fc84b9f078750171b3d9c36c6427e",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/r/r_4.4.3_linux_noarch_cflinuxfs5_8ef87927.tgz",
+  "sha256": "8ef8792752e8ec0b60b1964a46428a25323f0204edbc8761893318786f6c67c9",
   "source": {
     "url": "https://cran.r-project.org/src/base/R-4/R-4.4.3.tar.gz",
     "md5": null,
@@ -15,7 +15,7 @@
       "source": {
         "url": "https://cran.r-project.org/src/contrib/Rserve_1.8-19.tar.gz"
       },
-      "version": "1.8.19"
+      "version": "1.8.19.1"
     },
     "forecast": {
       "source": {
@@ -31,9 +31,9 @@
     },
     "shiny": {
       "source": {
-        "url": "https://cran.r-project.org/src/contrib/shiny_1.13.0.tar.gz"
+        "url": "https://cran.r-project.org/src/contrib/shiny_1.16.0.tar.gz"
       },
-      "version": "1.13.0"
+      "version": "1.16.0"
     }
   },
   "git_commit_sha": "0d93d224442dea253c2b086f088db6d0d3cfd9b592cd5496e8cb2143e90fc9e8"
