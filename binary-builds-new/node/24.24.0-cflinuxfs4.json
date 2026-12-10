@@ -1,0 +1,14 @@
+{
+  "version": "24.24.0",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/node/node_24.24.0_linux_x64_cflinuxfs4_08b2b5f5.tgz",
+  "sha256": "08b2b5f59637b3fae381db902300ae00dd0c179ee833fb68de3ea7fb6abe12ab",
+  "source": {
+    "url": "https://nodejs.org/dist/v24.24.0/node-v24.24.0.tar.gz",
+    "md5": null,
+    "sha256": "df65a3fd8b2fb1a1b17f6d5dcc20c17345f702794784f41f1ca531273c893180",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "df65a3fd8b2fb1a1b17f6d5dcc20c17345f702794784f41f1ca531273c893180",
+  "sub_dependencies": {}
+}
