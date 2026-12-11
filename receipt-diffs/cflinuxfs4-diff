@@ -1,6 +1,8 @@
-newpackages_cflinuxfs4_1796914079:
+newpackages_cflinuxfs4_1797001005:
 
 ```
+-ii  jq                     1.6-2.1ubuntu3.3             amd64 lightweight and flexible command-line JSON processor
++ii  jq                     1.6-2.1ubuntu3.4             amd64 lightweight and flexible command-line JSON processor
 -ii  libc-bin               2.35-0ubuntu3.18             amd64 GNU C Library: Binaries
 -ii  libc-dev-bin           2.35-0ubuntu3.18             amd64 GNU C Library: Development binaries
 -ii  libc6:amd64            2.35-0ubuntu3.18             amd64 GNU C Library: Shared libraries
@@ -17,10 +19,14 @@ newpackages_cflinuxfs4_1796914079:
 +ii  libdjvulibre-dev:amd64 3.5.28-2ubuntu0.22.04.3      amd64 Development files for the DjVu image format
 +ii  libdjvulibre-text      3.5.28-2ubuntu0.22.04.3      all   Linguistic support files for libdjvulibre
 +ii  libdjvulibre21:amd64   3.5.28-2ubuntu0.22.04.3      amd64 Runtime support for the DjVu image format
+-ii  libjq1:amd64           1.6-2.1ubuntu3.3             amd64 lightweight and flexible command-line JSON processor - shared library
++ii  libjq1:amd64           1.6-2.1ubuntu3.4             amd64 lightweight and flexible command-line JSON processor - shared library
 -ii  libpopt0:amd64         1.18-3build1                 amd64 lib for parsing cmdline parameters
 +ii  libpopt0:amd64         1.18-3ubuntu0.22.04.1        amd64 lib for parsing cmdline parameters
 -ii  locales                2.35-0ubuntu3.18             all   GNU C Library: National Language (locale) data [support]
 +ii  locales                2.35-0ubuntu3.19             all   GNU C Library: National Language (locale) data [support]
+-ii  patch                  2.7.6-7build2                amd64 Apply a diff file to an original
++ii  patch                  2.7.6-7ubuntu0.22.04.1       amd64 Apply a diff file to an original
 -ii  tar                    1.34+dfsg-1ubuntu0.1.22.04.6 amd64 GNU version of the tar archiving utility
 +ii  tar                    1.34+dfsg-1ubuntu0.1.22.04.7 amd64 GNU version of the tar archiving utility
 ```
