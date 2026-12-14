@@ -1,0 +1,14 @@
+{
+  "version": "1.70.0",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/datadog-javaagent/datadog-javaagent_1.70.0_linux_noarch_any-stack_b9d5b62b.jar",
+  "sha256": "b9d5b62b74fc9cbbd9234fb9a1d1d6d7dade209349794d267d74d865a0774bb3",
+  "source": {
+    "url": "https://repo1.maven.org/maven2/com/datadoghq/dd-java-agent/1.70.0/dd-java-agent-1.70.0.jar",
+    "md5": null,
+    "sha256": "",
+    "sha512": "6f7697887cccf3f9274a5eb04e98526d15c9ddf48d5cc39a2febe60b886ec5fe1cf9ecbbd19cd9528975204e85d4bcae9fc9ac0434e80a6f299ae7d35d21647b",
+    "sha1": null
+  },
+  "source_sha256": "b9d5b62b74fc9cbbd9234fb9a1d1d6d7dade209349794d267d74d865a0774bb3",
+  "sub_dependencies": {}
+}
