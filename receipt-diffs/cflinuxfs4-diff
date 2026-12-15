@@ -1,4 +1,4 @@
-newpackages_cflinuxfs4_1797259962:
+newpackages_cflinuxfs4_1797346033:
 
 ```
 -ii  cpp-11                    11.4.0-1ubuntu1~22.04.4    amd64 GNU C preprocessor
@@ -49,4 +49,6 @@ newpackages_cflinuxfs4_1797259962:
 +ii  libubsan1:amd64           12.3.0-1ubuntu1~22.04.5    amd64 UBSan -- undefined behaviour sanitizer (runtime)
 -ii  libwbclient0:amd64        2:4.15.13+dfsg-0ubuntu1.14 amd64 Samba winbind client library
 +ii  libwbclient0:amd64        2:4.15.13+dfsg-0ubuntu1.15 amd64 Samba winbind client library
+-ii  sudo                      1.9.9-1ubuntu2.7           amd64 Provide limited super user privileges to specific users
++ii  sudo                      1.9.9-1ubuntu2.8           amd64 Provide limited super user privileges to specific users
 ```
