@@ -1,4 +1,4 @@
-newpackages_cflinuxfs4_1797432325:
+newpackages_cflinuxfs4_1797518837:
 
 ```
 -ii  cpp-11                     11.4.0-1ubuntu1~22.04.4    amd64 GNU C preprocessor
@@ -77,8 +77,16 @@ newpackages_cflinuxfs4_1797432325:
 +ii  perl                       5.34.0-3ubuntu1.12         amd64 Larry Wall's Practical Extraction and Report Language
 +ii  perl-base                  5.34.0-3ubuntu1.12         amd64 minimal Perl system
 +ii  perl-modules-5.34          5.34.0-3ubuntu1.12         all   Core Perl modules
+-ii  rsync                      3.2.8-0ubuntu0.22.04.1     amd64 fast, versatile, remote (and local) file-copying tool
++ii  rsync                      3.2.8-0ubuntu0.22.04.2     amd64 fast, versatile, remote (and local) file-copying tool
 -ii  sudo                       1.9.9-1ubuntu2.7           amd64 Provide limited super user privileges to specific users
 +ii  sudo                       1.9.9-1ubuntu2.8           amd64 Provide limited super user privileges to specific users
+-ii  vim-common                 2:8.2.3995-1ubuntu2.36     all   Vi IMproved - Common files
+-ii  vim-tiny                   2:8.2.3995-1ubuntu2.36     amd64 Vi IMproved - enhanced vi editor - compact version
 -ii  wget                       1.21.2-2ubuntu1.5          amd64 retrieves files from the web
++ii  vim-common                 2:8.2.3995-1ubuntu2.37     all   Vi IMproved - Common files
++ii  vim-tiny                   2:8.2.3995-1ubuntu2.37     amd64 Vi IMproved - enhanced vi editor - compact version
 +ii  wget                       1.21.2-2ubuntu1.6          amd64 retrieves files from the web
+-ii  xxd                        2:8.2.3995-1ubuntu2.36     amd64 tool to make (or reverse) a hex dump
++ii  xxd                        2:8.2.3995-1ubuntu2.37     amd64 tool to make (or reverse) a hex dump
 ```
