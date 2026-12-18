@@ -1,0 +1,14 @@
+{
+  "version": "3.7.11",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/azure-application-insights/azure-application-insights_3.7.11_linux_noarch_any-stack_a9b07058.jar",
+  "sha256": "a9b07058abd6520b8a5c9d94602d9e8003212beb6bce99777780fa08a958097a",
+  "source": {
+    "url": "https://github.com/microsoft/ApplicationInsights-Java/releases/download/3.7.11/applicationinsights-agent-3.7.11.jar",
+    "md5": null,
+    "sha256": "a9b07058abd6520b8a5c9d94602d9e8003212beb6bce99777780fa08a958097a",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "a9b07058abd6520b8a5c9d94602d9e8003212beb6bce99777780fa08a958097a",
+  "sub_dependencies": {}
+}
