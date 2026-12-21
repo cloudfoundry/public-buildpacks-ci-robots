@@ -1,0 +1,14 @@
+{
+  "version": "4.0.2854",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/sealights-agent/sealights-agent_4.0.2854_linux_noarch_any-stack_4dd28603.zip",
+  "sha256": "4dd2860345defeb0b0b6899ea2c8f691483128ef52b613c052425d13dcb939d8",
+  "source": {
+    "url": "https://agents.sealights.co/sealights-java/sealights-java-4.0.2854.zip",
+    "md5": null,
+    "sha256": "4dd2860345defeb0b0b6899ea2c8f691483128ef52b613c052425d13dcb939d8",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "4dd2860345defeb0b0b6899ea2c8f691483128ef52b613c052425d13dcb939d8",
+  "sub_dependencies": {}
+}
