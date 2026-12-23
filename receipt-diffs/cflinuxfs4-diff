@@ -1,8 +1,2 @@
-newpackages_cflinuxfs4_1797950821:
+empty_1798037163:
 
-```
--ii  liberror-perl        0.17029-1                all   Perl module for error/exception handling in an OO-ish way
-+ii  liberror-perl        0.17029-1ubuntu0.22.04.1 all   Perl module for error/exception handling in an OO-ish way
--ii  linux-libc-dev:amd64 5.15.0-208.218           amd64 Linux Kernel Headers for development
-+ii  linux-libc-dev:amd64 5.15.0-217.227           amd64 Linux Kernel Headers for development
-```
