@@ -1,14 +1,8 @@
-newpackages_cflinuxfs4_1798124139:
+newpackages_cflinuxfs4_1798210279:
 
 ```
--ii  libc-bin        2.35-0ubuntu3.19 amd64 GNU C Library: Binaries
--ii  libc-dev-bin    2.35-0ubuntu3.19 amd64 GNU C Library: Development binaries
--ii  libc6:amd64     2.35-0ubuntu3.19 amd64 GNU C Library: Shared libraries
--ii  libc6-dev:amd64 2.35-0ubuntu3.19 amd64 GNU C Library: Development Libraries and Header Files
-+ii  libc-bin        2.35-0ubuntu3.20 amd64 GNU C Library: Binaries
-+ii  libc-dev-bin    2.35-0ubuntu3.20 amd64 GNU C Library: Development binaries
-+ii  libc6:amd64     2.35-0ubuntu3.20 amd64 GNU C Library: Shared libraries
-+ii  libc6-dev:amd64 2.35-0ubuntu3.20 amd64 GNU C Library: Development Libraries and Header Files
--ii  locales         2.35-0ubuntu3.19 all   GNU C Library: National Language (locale) data [support]
-+ii  locales         2.35-0ubuntu3.20 all   GNU C Library: National Language (locale) data [support]
+-ii  libexpat1:amd64     2.4.7-1ubuntu0.13 amd64 XML parsing C library - runtime library
+-ii  libexpat1-dev:amd64 2.4.7-1ubuntu0.13 amd64 XML parsing C library - development kit
++ii  libexpat1:amd64     2.4.7-1ubuntu0.14 amd64 XML parsing C library - runtime library
++ii  libexpat1-dev:amd64 2.4.7-1ubuntu0.14 amd64 XML parsing C library - development kit
 ```
