@@ -1,0 +1,14 @@
+{
+  "version": "1.10.0",
+  "url": "https://buildpacks.cloudfoundry.org/dependencies/libunwind/libunwind_1.10.0_linux_noarch_cflinuxfs5_4bf67257.tgz",
+  "sha256": "4bf67257a0942484e64309cb11836af6d474407df49587bd21f41ac7f8c12b5a",
+  "source": {
+    "url": "https://github.com/libunwind/libunwind/releases/download/v1.10.0/libunwind-1.10.0.tar.gz",
+    "md5": null,
+    "sha256": "ba20d855c85615a61be2a9372cac3ffd271900804ad372c38b7b34e0c2a07ee4",
+    "sha512": "",
+    "sha1": null
+  },
+  "source_sha256": "ba20d855c85615a61be2a9372cac3ffd271900804ad372c38b7b34e0c2a07ee4",
+  "sub_dependencies": {}
+}
