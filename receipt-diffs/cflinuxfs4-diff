@@ -1,2 +1,10 @@
-empty_1798555498:
+newpackages_cflinuxfs4_1798641940:
 
+```
+-ii  libcryptsetup12:amd64 2:2.4.3-1ubuntu1.3 amd64 disk encryption support - shared library
++ii  libcryptsetup12:amd64 2:2.4.3-1ubuntu1.5 amd64 disk encryption support - shared library
+-ii  libsqlite3-0:amd64    3.37.2-2ubuntu0.10 amd64 SQLite 3 shared library
+-ii  libsqlite3-dev:amd64  3.37.2-2ubuntu0.10 amd64 SQLite 3 development files
++ii  libsqlite3-0:amd64    3.37.2-2ubuntu0.13 amd64 SQLite 3 shared library
++ii  libsqlite3-dev:amd64  3.37.2-2ubuntu0.13 amd64 SQLite 3 development files
+```
